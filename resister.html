@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register form</title>
+</head>
+<body>
+    <form method="post" action="connect.php">
+        <table>
+            <tr>
+                <td>
+                    name:
+                </td>
+                <td>
+                    <input type="text" placeholder="name" name="username" >
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    date:
+                </td>
+                <td>
+                    <input type="text" placeholder="date" name="date" >
+                </td>
+            <tr>
+            <tr>
+                <td>
+                    how many members:
+                </td>
+
+                <td>
+                    <input type="text" placeholder="count" name="count" >
+                </td>
+            </tr>    
+            <tr>
+                <td>
+                    place:
+                </td>
+                <td>
+                    <input type="text" placeholder="place" name="place" >
+                </td>
+            </tr>   
+            <tr>
+                <td>
+                    visa requirements:
+                </td>
+                <td>
+                    <input type="radio" name="visa requirements" value="y">yes
+                    <input type="radio" name="visa requirements" value="n">no
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    email:
+                </td>
+                <td>
+                    <input type="mail" placeholder="mail" name="email">
+                </td>
+            </tr>  
+            <tr>
+                <td>
+                    phone no:
+                </td>
+                <td>
+                    <select name="phonecode">
+                        <option selected hidden value="">select code</option>
+                        <option value="977">977</option>
+                        <option value="978">978</option>
+                        <option value="979">979</option>
+                        <option value="980">980</option>
+                        <option value="981">981</option>
+                        <option value="982">982</option>
+                        <option value="983">983</option>
+                    </select>
+                    <input type="phone" placeholder="87654*****" name="phone" >
+                </td>
+            </tr>  
+            <tr>
+                <td>
+                    transportation delaits:
+                </td>
+                <td>
+                    <input type="text" placeholder="transportation delaits" name="td" >
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    coverage delaits:
+                </td>
+                <td>
+                    <input type="text" placeholder="coverage delaits" name="cd" >
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="submit" value="submit" name="">
+                </td>
+            </tr>
+        </table>
+    </form>
+    
+</body>
+</html>
